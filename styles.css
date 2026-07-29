@@ -18,7 +18,7 @@ body {
 }
 
 .btn-get-started:hover {
-  /* background-color: #d83b42; */
+  background-color: #d83b42;
   color: #ffffff;
 }
 
@@ -28,8 +28,6 @@ a.view:hover {
   background-color: transparent !important;
   border-color: #000000;            
 }
-
-/* Hero Section */
 .hero-section {
   padding-top: 18dvh;
   text-align: center;
@@ -129,9 +127,6 @@ a.view:hover {
   object-fit: contain;
   border-radius: 12px;
 }
-/* ==========================================
-   MORE FEATURES GRID SECTION
-   ========================================== */
 .more-features-section {
   max-width: 900px;
 }
@@ -162,7 +157,6 @@ a.view:hover {
   max-width: 380px;
 }
 
-/* Feature Icons */
 .icon-wrapper {
   display: flex;
   justify-content: center;
@@ -235,24 +229,6 @@ a.btn-view:hover {
 }
 
 
-@media (max-width: 768px) {
-  .section-title {
-    font-size: 28px;
-  }
-
-  .cta-title {
-    font-size: 30px;
-  }
-
-  .feature-box p {
-    font-size: 14px;
-  }
-
-  .footer-nav {
-    flex-direction: column;
-    gap: 12px !important;
-  }
-}
 
 
 
@@ -305,5 +281,21 @@ a.btn-view:hover {
 
   .feature-img {
     max-height: 350px;
+  }
+    .section-title {
+    font-size: 28px;
+  }
+
+  .cta-title {
+    font-size: 30px;
+  }
+
+  .feature-box p {
+    font-size: 14px;
+  }
+
+  .footer-nav {
+    flex-direction: column;
+    gap: 12px !important;
   }
 }
